@@ -1,0 +1,9 @@
+{
+  "name": "survey-scout",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Survey Scout static prototype",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.15.0"
+  }
+}

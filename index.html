@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Survey Scout</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="band">
+ <div class="wrap top">
+  <div>
+   <h1>Survey Scout</h1>
+   <p class="lede">Every question gets checked against published surveys before it reaches students, so you only ask what nobody has answered yet.</p>
+   <label class="f" for="rq">Research question</label>
+   <textarea class="fld" id="rq"></textarea>
+   <label class="f" for="pop">Who takes the survey</label>
+   <input class="fld" id="pop">
+  </div>
+  <div class="tally" aria-live="polite">
+   <div class="big" id="tn">16</div>
+   <div class="tsub" id="tt">questions</div>
+   <div id="bars"></div>
+   <div class="demo">Loaded with Carmine's FURC student AI survey as the working demo.</div>
+  </div>
+ </div>
+</header>
+<nav aria-label="Sections"><div class="wrap">
+ <a href="#build" id="n-build">Questions</a>
+ <a href="#sources" id="n-sources">Published surveys</a>
+ <a href="#preview" id="n-preview">Take the survey</a>
+ <a href="#export" id="n-export">Export</a>
+</div></nav>
+<main id="main"></main>
+<div class="toast" id="toast" hidden></div>
+<script src="app.js"></script>
+</body>
+</html>
